@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "app": "dhcpdb",
+  "updated": "2026-12-16",
+  "messages": [
+    {
+      "id": "dhcpdb-try-volumizer",
+      "text": "{{^paid}}Volumizer evens out loud and quiet tracks on your USB drive. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=REPLACE_VOLUMIZER_PACKAGE",
+      "show_when": "any"
+    },
+    {
+      "id": "dhcpdb-try-playlist",
+      "text": "{{^paid}}Playlist Merge blends two playlists by taste. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=playlist-merge",
+      "show_when": "any"
+    },
+    {
+      "id": "dhcpdb-no-ads",
+      "text": "{{^paid}}No ads here. Pay only if you like it, and only what you want.{{/paid}}",
+      "show_when": "not_paid"
+    },
+    {
+      "id": "dhcpdb-thanks",
+      "text": "{{#paid}}You've supported this app with {{total}}. Thank you.{{/paid}}",
+      "show_when": "any_paid"
+    }
+  ]
+}

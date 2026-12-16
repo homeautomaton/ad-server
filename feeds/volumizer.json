@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "app": "volumizer",
+  "updated": "2026-12-16",
+  "messages": [
+    {
+      "id": "volumizer-try-dhcpdb",
+      "text": "{{^paid}}I'm still trying out DHCP Leases. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=REPLACE_DHCPDB_PACKAGE",
+      "show_when": "any"
+    },
+    {
+      "id": "volumizer-try-playlist",
+      "text": "{{^paid}}Playlist Merge blends two playlists by taste. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=playlist-merge",
+      "show_when": "any"
+    },
+    {
+      "id": "volumizer-no-ads",
+      "text": "{{^paid}}No ads here. Pay only if you like it, and only what you want.{{/paid}}",
+      "show_when": "not_paid"
+    },
+    {
+      "id": "volumizer-thanks",
+      "text": "{{#paid}}You've supported Volumizer with {{total}}. Thank you.{{/paid}}",
+      "show_when": "any_paid"
+    }
+  ]
+}

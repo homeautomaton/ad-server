@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "app": "playlist-merge",
+  "updated": "2026-12-16",
+  "messages": [
+    {
+      "id": "playlist-try-dhcpdb",
+      "text": "{{^paid}}I'm still trying out DHCP Leases. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=REPLACE_DHCPDB_PACKAGE",
+      "show_when": "any"
+    },
+    {
+      "id": "playlist-try-volumizer",
+      "text": "{{^paid}}Volumizer evens out loud and quiet tracks on your USB drive. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=REPLACE_VOLUMIZER_PACKAGE",
+      "show_when": "any"
+    },
+    {
+      "id": "playlist-no-ads",
+      "text": "{{^paid}}No ads here. Pay only if you like it, and only what you want.{{/paid}}",
+      "show_when": "not_paid"
+    },
+    {
+      "id": "playlist-thanks",
+      "text": "{{#paid}}You've supported Playlist Merge with {{total}}. Thank you.{{/paid}}",
+      "show_when": "any_paid"
+    }
+  ]
+}
