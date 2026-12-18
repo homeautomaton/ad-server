@@ -1,27 +1,39 @@
 {
   "schema": 1,
   "app": "playlist-merge",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "messages": [
     {
-      "id": "playlist-try-dhcpdb",
-      "text": "{{^paid}}I'm still trying out DHCP Leases. Check it out.{{/paid}}",
-      "link": "https://play.google.com/store/apps/details?id=REPLACE_DHCPDB_PACKAGE",
+      "id": "playlist-merge-try-dhcpdb",
+      "text": "{{^paid}}I'm still trying out NetWatchman. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=org.example.dhcpdb",
       "show_when": "any"
     },
     {
-      "id": "playlist-try-volumizer",
+      "id": "playlist-merge-try-volumizer",
       "text": "{{^paid}}Volumizer evens out loud and quiet tracks on your USB drive. Try it free.{{/paid}}",
-      "link": "https://play.google.com/store/apps/details?id=REPLACE_VOLUMIZER_PACKAGE",
+      "link": "https://play.google.com/store/apps/details?id=com.volumizer",
       "show_when": "any"
     },
     {
-      "id": "playlist-no-ads",
+      "id": "playlist-merge-try-backgammon",
+      "text": "{{^paid}}Backgammon, for pass and play or two phones over Wi-Fi. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.example.backgammon",
+      "show_when": "any"
+    },
+    {
+      "id": "playlist-merge-try-phonemota",
+      "text": "{{^paid}}PhoneMOTA turns this phone's sensors and buttons into home automation devices. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.phonemota",
+      "show_when": "any"
+    },
+    {
+      "id": "playlist-merge-no-ads",
       "text": "{{^paid}}No ads here. Pay only if you like it, and only what you want.{{/paid}}",
       "show_when": "not_paid"
     },
     {
-      "id": "playlist-thanks",
+      "id": "playlist-merge-thanks",
       "text": "{{#paid}}You've supported Playlist Merge with {{total}}. Thank you.{{/paid}}",
       "show_when": "any_paid"
     }

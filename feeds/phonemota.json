@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "app": "phonemota",
+  "updated": "2026-12-18",
+  "messages": [
+    {
+      "id": "phonemota-try-dhcpdb",
+      "text": "I'm still trying out NetWatchman. Check it out.",
+      "link": "https://play.google.com/store/apps/details?id=org.example.dhcpdb",
+      "show_when": "any"
+    },
+    {
+      "id": "phonemota-try-volumizer",
+      "text": "Volumizer evens out loud and quiet tracks on your USB drive. Try it free.",
+      "link": "https://play.google.com/store/apps/details?id=com.volumizer",
+      "show_when": "any"
+    },
+    {
+      "id": "phonemota-try-playlist-merge",
+      "text": "Playlist Merge blends two playlists by taste. Try it free.",
+      "link": "https://play.google.com/store/apps/details?id=com.playlistmerge",
+      "show_when": "any"
+    },
+    {
+      "id": "phonemota-try-backgammon",
+      "text": "Backgammon, for pass and play or two phones over Wi-Fi. Try it free.",
+      "link": "https://play.google.com/store/apps/details?id=com.example.backgammon",
+      "show_when": "any"
+    },
+    {
+      "id": "phonemota-no-ads",
+      "text": "PhoneMOTA has no ads. Pay what you want, when you want.",
+      "show_when": "not_paid"
+    }
+  ]
+}

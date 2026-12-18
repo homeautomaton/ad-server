@@ -1,18 +1,30 @@
 {
   "schema": 1,
   "app": "dhcpdb",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "messages": [
     {
       "id": "dhcpdb-try-volumizer",
       "text": "{{^paid}}Volumizer evens out loud and quiet tracks on your USB drive. Try it free.{{/paid}}",
-      "link": "https://play.google.com/store/apps/details?id=REPLACE_VOLUMIZER_PACKAGE",
+      "link": "https://play.google.com/store/apps/details?id=com.volumizer",
       "show_when": "any"
     },
     {
-      "id": "dhcpdb-try-playlist",
+      "id": "dhcpdb-try-playlist-merge",
       "text": "{{^paid}}Playlist Merge blends two playlists by taste. Try it free.{{/paid}}",
-      "link": "https://play.google.com/store/apps/details?id=playlist-merge",
+      "link": "https://play.google.com/store/apps/details?id=com.playlistmerge",
+      "show_when": "any"
+    },
+    {
+      "id": "dhcpdb-try-backgammon",
+      "text": "{{^paid}}Backgammon, for pass and play or two phones over Wi-Fi. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.example.backgammon",
+      "show_when": "any"
+    },
+    {
+      "id": "dhcpdb-try-phonemota",
+      "text": "{{^paid}}PhoneMOTA turns this phone's sensors and buttons into home automation devices. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.phonemota",
       "show_when": "any"
     },
     {
@@ -22,7 +34,7 @@
     },
     {
       "id": "dhcpdb-thanks",
-      "text": "{{#paid}}You've supported this app with {{total}}. Thank you.{{/paid}}",
+      "text": "{{#paid}}You've supported NetWatchman with {{total}}. Thank you.{{/paid}}",
       "show_when": "any_paid"
     }
   ]

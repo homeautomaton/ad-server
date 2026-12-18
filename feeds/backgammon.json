@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "app": "backgammon",
+  "updated": "2026-12-18",
+  "messages": [
+    {
+      "id": "backgammon-try-dhcpdb",
+      "text": "{{^paid}}I'm still trying out NetWatchman. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=org.example.dhcpdb",
+      "show_when": "any"
+    },
+    {
+      "id": "backgammon-try-volumizer",
+      "text": "{{^paid}}Volumizer evens out loud and quiet tracks on your USB drive. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.volumizer",
+      "show_when": "any"
+    },
+    {
+      "id": "backgammon-try-playlist-merge",
+      "text": "{{^paid}}Playlist Merge blends two playlists by taste. Try it free.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.playlistmerge",
+      "show_when": "any"
+    },
+    {
+      "id": "backgammon-try-phonemota",
+      "text": "{{^paid}}PhoneMOTA turns this phone's sensors and buttons into home automation devices. Check it out.{{/paid}}",
+      "link": "https://play.google.com/store/apps/details?id=com.phonemota",
+      "show_when": "any"
+    },
+    {
+      "id": "backgammon-no-ads",
+      "text": "{{^paid}}No ads here. Pay only if you like it, and only what you want.{{/paid}}",
+      "show_when": "not_paid"
+    },
+    {
+      "id": "backgammon-thanks",
+      "text": "{{#paid}}You've supported Backgammon with {{total}}. Thank you.{{/paid}}",
+      "show_when": "any_paid"
+    }
+  ]
+}
